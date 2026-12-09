@@ -17,11 +17,20 @@ final class PortailController extends AbstractController
     }
 
 
-    #[Route('/', name: 'app_cv')]
-    public function cv(): Response
+    #[Route('/', name: 'app_accueil')]
+    public function accueil(): Response
     {
-        return $this->render('portail/cv.html.twig', [
-            'title' => 'Mon CV',
+        return $this->render('portail/accueil.html.twig', [
+            'controller_name' => 'Salutation',
+            'age' => 19,
+        ]);
+    }
+
+    #[Route('/procedures', name: 'app_procedures')]
+    public function procedures(): Response
+    {
+        return $this->render('portail/index.html.twig', [
+            'controller_name' => 'Procedures',
             'age' => 19,
         ]);
     }
