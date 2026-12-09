@@ -8,10 +8,6 @@
         {% block stylesheets %}
         {% endblock %}
 
-        {% block javascripts %}
-            {% block importmap %}{{ importmap('app') }}{% endblock %}
-        {% endblock %}
-
         {% set frankenphp_hot_reload = app.request.server.get('FRANKENPHP_HOT_RELOAD') %}
         {% if frankenphp_hot_reload %}
         <meta name="frankenphp-hot-reload:url" content="{{ frankenphp_hot_reload }}">
@@ -22,7 +18,7 @@
     <body>
         <nav class="navbar lg:navbar-expand bg-2" data-bs-theme="dark">
             <div class="container-fluid">
-                <a class="navbar-brand" href="#">Navbar</a>
+                <a class="Emeric-CHARPIN" href="/">Navbar</a>
                 <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon" aria-hidden="true"></span>
                 </button>
@@ -34,36 +30,18 @@
                     <div class="drawer-body">
                         <ul class="nav navbar-nav me-auto">
                             <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                <a class="nav-link" aria-current="/" href="#">CV</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Features</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#">Pricing</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#">About</a>
-                            </li>
-                            <li class="nav-item">
-                                <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
-                                <div class="menu" data-bs-theme="dark">
-                                    <a class="menu-item" href="#">Action</a>
-                                    <a class="menu-item" href="#">Another action</a>
-                                    <a class="menu-item" href="#">Something else here</a>
-                                    <hr class="menu-divider">
-                                    <a class="menu-item" href="#">Separated link</a>
-                                </div>
+                                <a class="nav-link" href="/procedures">Procédures</a>
                             </li>
                         </ul>
-                        <form class="hstack gap-2" role="search">
-                            <input class="form-control" type="search" placeholder="Search" aria-label="Search" data-bs-theme="dark">
-                            <button class="btn-solid theme-secondary" type="submit">Search</button>
-                        </form>
                     </div>
                 </dialog>
+                
             </div>
         </nav>
-        {% block body %}{% endblock %}
+         <div class="container mt-4">{% block body %}{% endblock %}</div>
+        
     </body>
 </html>
