@@ -2,15 +2,53 @@
 
 {% block title %}E-Portfolio{% endblock %}
 
+
+
 {% block body %}
+    <h1 class="mb-4">E-Portfolio</h1>
 
-<div class="example-wrapper">
-    <h1>Hello {{ controller_name }}! ✅</h1>
+    {# Sommaire avec liens ancres #}
+    <div class="card mb-5">
+        <div class="card-header">
+            <h2 class="h5 mb-0">Sommaire</h2>
+        </div>
+        <div class="card-body">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item bg-transparent">
+                    <a href="#Administrer" class="text-decoration-none">1. Administrer les réseaux et l'Internet</a>
+                    <ul class="mt-2 mb-1">
+                    <li><a href="#Administrer-compétence 1" class="text-decoration-none"></a></li>
+                    <li><a href="#Administrer-compétence 2" class="text-decoration-none"></a></li>
+                </ul>
+                </li>
+                <li class="list-group-item bg-transparent">
+                    <a href="#Connecter" class="text-decoration-none">2. Connecter les entreprises et les usagers</a>
+                </li>
+                <li class="list-group-item bg-transparent">
+                    <a href="#Programmer" class="text-decoration-none">3. Créer des outils et des applications informatiques pour les RT</a>
+                </li>
+            </ul>
+        </div>
+    </div>
 
-    This friendly message is coming from:
-    <ul>
-        <li>Your controller at <code>C:/A1_charpin_emeric/src/Controller/PortailController.php</code></li>
-        <li>Your template at <code>C:/A1_charpin_emeric/templates/portail/index.html.twig</code></li>
-    </ul>
-</div>
+    {# Sections cibles avec les attributs id correspondants #}
+    <section id="Administrer" class="mb-5">
+        <h2>Administrer les réseaux et l'Internet</h2>
+        <p>Votre texte de présentation ici...</p>
+        <h3 id="Administrer-compétence 1" class="h5 mt-3">compétence 1</h3>
+        <p>Votre présentation personnelle...</p>
+
+        <h3 id="Administrer-compétence 2" class="h5 mt-3">compétence 2</h3>
+        <p>Ce que vous recherchez (stage, alternance, projet...)...</p>
+    </section>
+
+    <section id="Connecter" class="mb-5">
+        <h2>Connecter les entreprises et les usagers</h2>
+        <p>Votre parcours scolaire et vos diplômes...</p>
+    </section>
+
+    <section id="Programmer" class="mb-5">
+        <h2>Créer des outils et des applications informatiques pour les RT</h2>
+        <p>Vos stages, alternances ou emplois...</p>
+    </section>
 {% endblock %}

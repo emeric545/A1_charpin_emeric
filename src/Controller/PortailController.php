@@ -44,6 +44,15 @@ final class PortailController extends AbstractController
         ]);
     }
 
+     #[Route('/more', name: 'app_more')]
+    public function more(): Response
+    {
+        return $this->render('portail/more.html.twig', [
+            'controller_name' => 'more',
+            'age' => 19,
+        ]);
+    }
+
      #[Route('/about', name: 'app_about')]
     public function about(): Response
     {
