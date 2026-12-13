@@ -5,8 +5,18 @@
 {% block body %}
 <div id="top"></div>
 
+<div class="d-flex justify-content-end mb-3">
+    <a href="{{ asset('documents/CV_Emeric_CHARPIN.pdf') }}" download class="btn btn-lg text-white" style="background-color: #c084fc; border: 2px solid #c084fc;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-download me-2" viewBox="0 0 16 16">
+            <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+            <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+        </svg>
+        Télécharger le CV (PDF)
+    </a>
+</div>
+
 {# En-tête du CV #}
-<header class="card mb-4 p-4" style="border: 2px solid #c084fc; border-radius: 10px; background-color: transparent;">
+<header class="card mb-4 p-4" style="border: 2px solid #c084fc; border-radius: 10px;">
     <div class="row align-items-center">
         <div class="col-md-8">
             <h1 class="mb-1">Emeric CHARPIN</h1>
@@ -18,47 +28,47 @@
         <div class="col-md-4 mt-3 mt-md-0">
             <ul class="list-unstyled mb-0">
                 <li><strong>Adresse :</strong> Baudemont, 71800</li>
-                <li><strong>Téléphone :</strong> 06 23 56 85 75</a></li>
-                <li><strong>E-mail :</strong> emericcharpin@etu.univ-st-etienne.fr</a></li>
+                <li><strong>Téléphone :</strong> 06 23 56 85 75</li>
+                <li><strong>E-mail :</strong> emericcharpin@etu.univ-st-etienne.fr</li>
             </ul>
         </div>
     </div>
 </header>
 
 {# Sommaire avec parties et sous-parties cliquables #}
-<nav aria-label="Sommaire du CV" class="card mb-5">
-    <div class="card-header">
+<nav aria-label="Sommaire du CV" class="card mb-5" style="border: 2px solid #c084fc; border-radius: 10px;">
+    <div class="card-header bg-transparent border-bottom border-secondary">
         <h2 class="h5 mb-0">Sommaire</h2>
     </div>
     <div class="card-body">
         <ul class="list-group list-group-flush">
             <li class="list-group-item bg-transparent">
-                <a href="#profil" class="fw-bold text-decoration-none">1. Profil</a>
+                <a href="#profil" class="fw-bold text-decoration-none text-white">1. Profil</a>
                 <ul class="mt-2">
-                    <li><a href="#profil-presentation" class="text-decoration-none">Présentation &amp; objectif d'alternance</a></li>
+                    <li><a href="#profil-presentation" class="text-decoration-none text-light">Présentation &amp; objectif d'alternance</a></li>
                 </ul>
             </li>
 
             <li class="list-group-item bg-transparent">
-                <a href="#competences" class="fw-bold text-decoration-none">2. Compétences</a>
+                <a href="#competences" class="fw-bold text-decoration-none text-white">2. Compétences</a>
                 <ul class="mt-2">
-                    <li><a href="#comp-techniques" class="text-decoration-none">Programmation, Réseaux, Systèmes &amp; Outils</a></li>
-                    <li><a href="#comp-savoir-etre" class="text-decoration-none">Savoir-être</a></li>
+                    <li><a href="#comp-techniques" class="text-decoration-none text-light">Programmation, Réseaux, Systèmes &amp; Outils</a></li>
+                    <li><a href="#comp-savoir-etre" class="text-decoration-none text-light">Savoir-être</a></li>
                 </ul>
             </li>
 
             <li class="list-group-item bg-transparent">
-                <a href="#formation" class="fw-bold text-decoration-none">3. Formation</a>
+                <a href="#formation" class="fw-bold text-decoration-none text-white">3. Formation</a>
                 <ul class="mt-2">
-                    <li><a href="#formation-but" class="text-decoration-none">BUT Réseaux et Télécommunications</a></li>
-                    <li><a href="#formation-bac" class="text-decoration-none">Baccalauréat Technologique STI2D</a></li>
+                    <li><a href="#formation-but" class="text-decoration-none text-light">BUT Réseaux et Télécommunications</a></li>
+                    <li><a href="#formation-bac" class="text-decoration-none text-light">Baccalauréat Technologique STI2D</a></li>
                 </ul>
             </li>
 
             <li class="list-group-item bg-transparent">
-                <a href="#langues-interets" class="fw-bold text-decoration-none">4. Langues</a>
+                <a href="#langues-interets" class="fw-bold text-decoration-none text-white">4. Langues</a>
                 <ul class="mt-2">
-                    <li><a href="#langues" class="text-decoration-none">Langues</a></li>
+                    <li><a href="#langues" class="text-decoration-none text-light">Langues</a></li>
                 </ul>
             </li>
         </ul>
@@ -67,9 +77,9 @@
 
 {# 1. Profil #}
 <section id="profil" class="mb-5">
-    <h2 class="border-bottom border-secondary pb-2 mb-3">1. Profil</h2>
+    <h2 class="border-bottom border-secondary pb-2 mb-3">Profil</h2>
 
-    <article id="profil-presentation" class="card mb-3">
+    <article id="profil-presentation" class="card mb-3" style="border: 2px solid #c084fc; border-radius: 10px;">
         <div class="card-body">
             <h3 class="h5 card-title">Présentation &amp; objectif d'alternance</h3>
             <p class="mb-0">
@@ -81,12 +91,12 @@
 
 {# 2. Compétences #}
 <section id="competences" class="mb-5">
-    <h2 class="border-bottom border-secondary pb-2 mb-3">2. Compétences</h2>
+    <h2 class="border-bottom border-secondary pb-2 mb-3">Compétences</h2>
 
     <h3 id="comp-techniques" class="h5 mt-3">Programmation, Réseaux, Systèmes &amp; Outils</h3>
     <div class="row g-3 mb-4">
         <div class="col-md-4">
-            <article class="card h-100">
+            <article class="card h-100" style="border: 2px solid #c084fc; border-radius: 10px;">
                 <div class="card-body">
                     <h4 class="h6 card-title text-warning">Programmation</h4>
                     <p class="mb-0">Écriture de scripts en Python.</p>
@@ -94,7 +104,7 @@
             </article>
         </div>
         <div class="col-md-4">
-            <article class="card h-100">
+            <article class="card h-100" style="border: 2px solid #c084fc; border-radius: 10px;">
                 <div class="card-body">
                     <h4 class="h6 card-title text-warning">Réseaux et Systèmes</h4>
                     <p class="mb-0">Adressage IP, Linux.</p>
@@ -102,7 +112,7 @@
             </article>
         </div>
         <div class="col-md-4">
-            <article class="card h-100">
+            <article class="card h-100" style="border: 2px solid #c084fc; border-radius: 10px;">
                 <div class="card-body">
                     <h4 class="h6 card-title text-warning">Outils</h4>
                     <p class="mb-0">Packet Tracer, Wireshark, Git.</p>
@@ -112,7 +122,7 @@
     </div>
 
     <h3 id="comp-savoir-etre" class="h5 mt-3">Savoir-être</h3>
-    <article class="card">
+    <article class="card" style="border: 2px solid #c084fc; border-radius: 10px;">
         <div class="card-body">
             <p class="mb-0">Travail en équipe, autonomie, rigueur.</p>
         </div>
@@ -121,9 +131,9 @@
 
 {# 3. Formation #}
 <section id="formation" class="mb-5">
-    <h2 class="border-bottom border-secondary pb-2 mb-3">3. Formation</h2>
+    <h2 class="border-bottom border-secondary pb-2 mb-3">Formation</h2>
 
-    <article id="formation-but" class="card mb-3">
+    <article id="formation-but" class="card mb-3" style="border: 2px solid #c084fc; border-radius: 10px;">
         <div class="card-body">
             <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
                 <div>
@@ -134,7 +144,7 @@
         </div>
     </article>
 
-    <article id="formation-bac" class="card mb-3">
+    <article id="formation-bac" class="card mb-3" style="border: 2px solid #c084fc; border-radius: 10px;">
         <div class="card-body">
             <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
                 <div>
@@ -148,10 +158,10 @@
 
 {# 4. Langues et centres d'intérêt #}
 <section id="langues-interets" class="mb-5">
-    <h2 class="border-bottom border-secondary pb-2 mb-3">4. Langues et centres d'intérêt</h2>
+    <h2 class="border-bottom border-secondary pb-2 mb-3">Langues</h2>
 
     <h3 id="langues" class="h5 mt-3">Langues</h3>
-    <article class="card mb-3">
+    <article class="card mb-3" style="border: 2px solid #c084fc; border-radius: 10px;">
         <div class="card-body">
             <ul class="mb-0">
                 <li><strong>Français :</strong> langue maternelle</li>
@@ -163,6 +173,5 @@
 
 <footer id="liens" class="pt-3 pb-4 border-top border-secondary d-flex justify-content-between flex-wrap gap-2">
     <small class="text-muted">E-Portfolio / CV — BUT Réseaux et Télécommunications</small>
-    <a href="#top" class="small text-decoration-none">↑ Haut de la page</a>
 </footer>
 {% endblock %}

@@ -3,11 +3,8 @@
 {% block title %}À propos{% endblock %}
 
 {% block body %}
-<style>
-    .example-wrapper {max-width: 800px; width: 95%; font: 18px/1.5 sans-serif; }
-    .example-wrapper code { background: #ffffff; padding: 2px 6px; }
-</style>
-<div class="example-wrapper">
+<div id="top"></div>
+
 <h1>À propos</h1>
 
 <ul>
@@ -28,7 +25,7 @@
 <h2 class="h4 text-warning mt-5">Technologies utilisées pour ce projet</h2>
 <p class="mb-4">Ce site a été conçu avec les outils suivants :</p>
 
-<div class="d-flex flex-wrap gap-3 mb-5 justify-content-between">
+<div class="d-flex flex-wrap gap-3 mb-5 justify-content-start">
     <!-- Symfony -->
     <a href="https://symfony.com/" target="_blank" rel="noopener noreferrer">
         <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white" alt="Symfony" style="height: 50px;">
@@ -37,11 +34,6 @@
     <!-- PHP -->
     <a href="https://www.php.net/" target="_blank" rel="noopener noreferrer">
         <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" style="height: 50px;">
-    </a>
-
-    <!-- Twig -->
-    <a href="https://twig.symfony.com/" target="_blank" rel="noopener noreferrer">
-        <img src="https://img.shields.io/badge/Twig-339933?style=for-the-badge&logo=twig&logoColor=white" alt="Twig" style="height: 50px;">
     </a>
 
     <!-- Ren'Py -->
@@ -54,11 +46,6 @@
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" style="height: 50px;">
     </a>
 
-    <!-- CSS3 -->
-    <a href="https://developer.mozilla.org/fr/docs/Web/CSS" target="_blank" rel="noopener noreferrer">
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" style="height: 50px;">
-    </a>
-
     <!-- Bootstrap -->
     <a href="https://getbootstrap.com/" target="_blank" rel="noopener noreferrer">
         <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" style="height: 50px;">
@@ -69,6 +56,4 @@
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" style="height: 50px;">
     </a>
 </div>
-
-
 {% endblock %}
