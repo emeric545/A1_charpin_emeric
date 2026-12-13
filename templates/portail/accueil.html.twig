@@ -1,10 +1,52 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Salutation !{% endblock %}
+{% block title %}Salutation{% endblock %}
 
 {% block body %}
+<style>
+    .overlord-bg {
+        /* On applique l'image de fond */
+        background-image: linear-gradient(rgba(30, 30, 35, 0.85), rgba(30, 30, 35, 0.85)), url('{{ asset('images/fond_overlord.jpg') }}');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        
+        /* On s'assure que la zone prend tout l'écran */
+        min-height: 100vh;
+        padding: 50px;
+        color: white; /* Texte en blanc pour contraster */
+    }
 
+    .overlord-content {
+        max-width: 800px; /* Limite la largeur du texte pour lire facilement */
+        margin: 0 auto; /* Centre le bloc de texte */
+        background-color: rgba(0, 0, 0, 0.6); /* Un petit encadré sombre derrière le texte */
+        padding: 30px;
+        border-radius: 10px;
+        border: 1px solid #c084fc; /* Bordure violette rappelant Ainz */
+    }
+    
+    h1 {
+        color: #c084fc; /* Titre violet */
+        text-shadow: 2px 2px 4px #000;
+    }
+</style>
 
-    <h1>Parlons de ma Puissance</h1>
-    <p>Je suis le grand Ainz Ooal Gown</p>
+<div class="overlord-bg">
+    <div class="overlord-content">
+        <h1>Parlons de ma Puissance</h1>
+        <p class="lead">Je suis le grand Ainz Ooal Gown, Souverain de Nazarick.</p>
+        
+        <p>
+            Derrière cette armure de squelette se cache un étudiant en BUT Réseaux et Télécoms : Emeric. 
+            J'ai choisi ce thème car j'apprécie l'univers de <em>Overlord</em>, mais aussi pour prouver que 
+            l'informatique et la pop culture peuvent se rejoindre.
+        </p>
+        
+        <p>
+            Ce que j'aime : l'administration système, la cybersécurité, mais aussi les jeux vidéo, 
+            l'animation japonaise et la programmation (comme la création de ce visual novel !).
+        </p>
+    </div>
+</div>
 {% endblock %}

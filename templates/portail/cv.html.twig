@@ -3,6 +3,166 @@
 {% block title %}CV{% endblock %}
 
 {% block body %}
-    <h1>CV</h1>
-    <p>Je suis le grand Ainz Ooal Gown, bow before me</p>
+<div id="top"></div>
+
+{# En-tête du CV #}
+<header class="card mb-4 p-4" style="border: 2px solid #c084fc; border-radius: 10px; background-color: transparent;">
+    <div class="row align-items-center">
+        <div class="col-md-8">
+            <h1 class="mb-1">Emeric CHARPIN</h1>
+            <p class="lead text-warning mb-2">Étudiant en BUT Réseaux et Télécommunications — Recherche d'alternance</p>
+            <p class="mb-0">
+                Rentrée 2026 • IUT de Roanne
+            </p>
+        </div>
+        <div class="col-md-4 mt-3 mt-md-0">
+            <ul class="list-unstyled mb-0">
+                <li><strong>Adresse :</strong> Baudemont, 71800</li>
+                <li><strong>Téléphone :</strong> 06 23 56 85 75</a></li>
+                <li><strong>E-mail :</strong> emericcharpin@etu.univ-st-etienne.fr</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+{# Sommaire avec parties et sous-parties cliquables #}
+<nav aria-label="Sommaire du CV" class="card mb-5">
+    <div class="card-header">
+        <h2 class="h5 mb-0">Sommaire</h2>
+    </div>
+    <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-transparent">
+                <a href="#profil" class="fw-bold text-decoration-none">1. Profil</a>
+                <ul class="mt-2">
+                    <li><a href="#profil-presentation" class="text-decoration-none">Présentation &amp; objectif d'alternance</a></li>
+                </ul>
+            </li>
+
+            <li class="list-group-item bg-transparent">
+                <a href="#competences" class="fw-bold text-decoration-none">2. Compétences</a>
+                <ul class="mt-2">
+                    <li><a href="#comp-techniques" class="text-decoration-none">Programmation, Réseaux, Systèmes &amp; Outils</a></li>
+                    <li><a href="#comp-savoir-etre" class="text-decoration-none">Savoir-être</a></li>
+                </ul>
+            </li>
+
+            <li class="list-group-item bg-transparent">
+                <a href="#formation" class="fw-bold text-decoration-none">3. Formation</a>
+                <ul class="mt-2">
+                    <li><a href="#formation-but" class="text-decoration-none">BUT Réseaux et Télécommunications</a></li>
+                    <li><a href="#formation-bac" class="text-decoration-none">Baccalauréat Technologique STI2D</a></li>
+                </ul>
+            </li>
+
+            <li class="list-group-item bg-transparent">
+                <a href="#langues-interets" class="fw-bold text-decoration-none">4. Langues</a>
+                <ul class="mt-2">
+                    <li><a href="#langues" class="text-decoration-none">Langues</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+{# 1. Profil #}
+<section id="profil" class="mb-5">
+    <h2 class="border-bottom border-secondary pb-2 mb-3">1. Profil</h2>
+
+    <article id="profil-presentation" class="card mb-3">
+        <div class="card-body">
+            <h3 class="h5 card-title">Présentation &amp; objectif d'alternance</h3>
+            <p class="mb-0">
+                Étudiant en 1re année de BUT Réseaux et Télécommunications à l'IUT de Roanne, je recherche une alternance pour la rentrée 2028 afin de développer mes compétences techniques sur le terrain au sein d'une équipe informatique ou réseau. Rigoureux et motivé, je souhaite mettre mes premières bases en programmation et en réseaux au service de vos projets.
+            </p>
+        </div>
+    </article>
+</section>
+
+{# 2. Compétences #}
+<section id="competences" class="mb-5">
+    <h2 class="border-bottom border-secondary pb-2 mb-3">2. Compétences</h2>
+
+    <h3 id="comp-techniques" class="h5 mt-3">Programmation, Réseaux, Systèmes &amp; Outils</h3>
+    <div class="row g-3 mb-4">
+        <div class="col-md-4">
+            <article class="card h-100">
+                <div class="card-body">
+                    <h4 class="h6 card-title text-warning">Programmation</h4>
+                    <p class="mb-0">Écriture de scripts en Python.</p>
+                </div>
+            </article>
+        </div>
+        <div class="col-md-4">
+            <article class="card h-100">
+                <div class="card-body">
+                    <h4 class="h6 card-title text-warning">Réseaux et Systèmes</h4>
+                    <p class="mb-0">Adressage IP, Linux.</p>
+                </div>
+            </article>
+        </div>
+        <div class="col-md-4">
+            <article class="card h-100">
+                <div class="card-body">
+                    <h4 class="h6 card-title text-warning">Outils</h4>
+                    <p class="mb-0">Packet Tracer, Wireshark, Git.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    <h3 id="comp-savoir-etre" class="h5 mt-3">Savoir-être</h3>
+    <article class="card">
+        <div class="card-body">
+            <p class="mb-0">Travail en équipe, autonomie, rigueur.</p>
+        </div>
+    </article>
+</section>
+
+{# 3. Formation #}
+<section id="formation" class="mb-5">
+    <h2 class="border-bottom border-secondary pb-2 mb-3">3. Formation</h2>
+
+    <article id="formation-but" class="card mb-3">
+        <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                <div>
+                    <h3 class="h5 card-title mb-1">BUT Réseaux et Télécommunications (1re année)</h3>
+                    <p class="text-muted mb-0">IUT de Roanne</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article id="formation-bac" class="card mb-3">
+        <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                <div>
+                    <h3 class="h5 card-title mb-1">Baccalauréat Technologique (STI2D) — Mention Assez Bien</h3>
+                    <p class="text-muted mb-0">Lycée Camille Claudel, Digoin</p>
+                </div>
+            </div>
+        </div>
+    </article>
+</section>
+
+{# 4. Langues et centres d'intérêt #}
+<section id="langues-interets" class="mb-5">
+    <h2 class="border-bottom border-secondary pb-2 mb-3">4. Langues et centres d'intérêt</h2>
+
+    <h3 id="langues" class="h5 mt-3">Langues</h3>
+    <article class="card mb-3">
+        <div class="card-body">
+            <ul class="mb-0">
+                <li><strong>Français :</strong> langue maternelle</li>
+                <li><strong>Anglais :</strong> niveau B2</li>
+            </ul>
+        </div>
+    </article>
+</section>
+
+<footer id="liens" class="pt-3 pb-4 border-top border-secondary d-flex justify-content-between flex-wrap gap-2">
+    <small class="text-muted">E-Portfolio / CV — BUT Réseaux et Télécommunications</small>
+    <a href="#top" class="small text-decoration-none">↑ Haut de la page</a>
+</footer>
 {% endblock %}

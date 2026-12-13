@@ -8,47 +8,165 @@
     <h1 class="mb-4">E-Portfolio</h1>
 
     {# Sommaire avec liens ancres #}
-    <div class="card mb-5">
-        <div class="card-header">
-            <h2 class="h5 mb-0">Sommaire</h2>
-        </div>
-        <div class="card-body">
-            <ul class="list-group list-group-flush">
-                <li class="list-group-item bg-transparent">
-                    <a href="#Administrer" class="text-decoration-none">1. Administrer les réseaux et l'Internet</a>
-                    <ul class="mt-2 mb-1">
-                    <li><a href="#Administrer-compétence 1" class="text-decoration-none"></a></li>
-                    <li><a href="#Administrer-compétence 2" class="text-decoration-none"></a></li>
-                </ul>
-                </li>
-                <li class="list-group-item bg-transparent">
-                    <a href="#Connecter" class="text-decoration-none">2. Connecter les entreprises et les usagers</a>
-                </li>
-                <li class="list-group-item bg-transparent">
-                    <a href="#Programmer" class="text-decoration-none">3. Créer des outils et des applications informatiques pour les RT</a>
-                </li>
-            </ul>
-        </div>
+<div class="card mb-5 mx-auto text-center">
+    <div class="card-header">
+        <h2 class="h5 mb-0">Sommaire</h2>
     </div>
+    <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-transparent">
+                <a href="#admin-reseaux" class="text-decoration-none fw-bold">1. Administrer les réseaux et l'Internet</a>
+            </li>
+            <li class="list-group-item bg-transparent">
+                <a href="#connecter-entreprises" class="text-decoration-none fw-bold">2. Connecter les entreprises et les usagers</a>
+            </li>
+            <li class="list-group-item bg-transparent">
+                <a href="#rt3-creer-outils" class="text-decoration-none fw-bold">3. Créer des outils et des applications informatiques pour les RT</a>
+            </li>
+        </ul>
+    </div>
+</div>
 
     {# Sections cibles avec les attributs id correspondants #}
     <section id="Administrer" class="mb-5">
-        <h2>Administrer les réseaux et l'Internet</h2>
-        <p>Votre texte de présentation ici...</p>
-        <h3 id="Administrer-compétence 1" class="h5 mt-3">compétence 1</h3>
-        <p>Votre présentation personnelle...</p>
+        <section id="admin-reseaux" class="mb-5">
+    <h2 class="border-bottom border-secondary pb-2 mb-3">Administrer les réseaux et l'Internet</h2>
 
-        <h3 id="Administrer-compétence 2" class="h5 mt-3">compétence 2</h3>
-        <p>Ce que vous recherchez (stage, alternance, projet...)...</p>
+    <article class="card mb-4" style="border: 2px solid #c084fc; border-radius: 10px; background-color: transparent;">
+
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-dark table-bordered mb-0 align-middle">
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="w-25 text-info">Description de la preuve</th>
+                            <td>
+                                Identification d'un dysfonctionnement sur le noyau C3 lors des tests : deux paires sont inversées, ce qui entraîne la disqualification pour défaut de schéma de câblage.
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-info">Difficultés</th>
+                            <td>
+                                Prise en main de l'appareil de mesure et interprétation des anomalies remontées sur le rapport de test.
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-info">Démarche &amp; axes d'amélioration</th>
+                            <td>
+                                Analyse méthodique du rapport Fluke afin d'isoler l'inversion de paires, avec pour axe d'amélioration la vérification systématique du repérage des fils avant le sertissage.
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-info">Visuel de la preuve</th>
+                            <td>
+                                <img
+                                    src="{{ asset('images/cableIQ.png') }}"
+                                    alt="Rapport Fluke Networks — ID Câble IUT SalleG007 C3"
+                                    class="img-fluid rounded border border-secondary"
+                                >
+                                <small class="d-block text-muted mt-1">
+                                </small>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </article>
+</section>
     </section>
 
     <section id="Connecter" class="mb-5">
-        <h2>Connecter les entreprises et les usagers</h2>
-        <p>Votre parcours scolaire et vos diplômes...</p>
-    </section>
+        <section id="connecter-entreprises" class="mb-5">
+    <h2 class="border-bottom border-secondary pb-2 mb-3">Connecter les entreprises et les usagers</h2>
+
+    <article class="card mb-4" style="border: 2px solid #c084fc; border-radius: 10px; background-color: transparent;">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-dark table-bordered mb-0 align-middle">
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="w-25 text-info">Description de la preuve</th>
+                            <td>
+                                Relevé des mesures WiFi du réseau eduroam sur différents points à l'IUT de Roanne dans le cadre de la SAÉ13 (AP, Signal Strength, Signal Level, Noise Level, SNR et canaux) consignées dans un tableur avec code couleur selon le SNR.
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-info">Difficultés</th>
+                            <td>
+                                Variations du signal, du bruit et du SNR selon les zones et points d'accès relevés, ainsi que la lecture des nombreux canaux détectés sur chaque point de mesure.
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-info">Démarche &amp; axes d'amélioration</th>
+                            <td>
+                                Collecte et structuration des mesures dans un tableau avec repérage visuel du SNR, avec pour axe d'amélioration l'exploitation complète des données pour établir des plans zonés précis (intérieur et extérieur) et des courbes de couverture.
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-info">Visuel de la preuve</th>
+                            <td>
+                                <img
+                                    src="{{ asset('images/tableur.png') }}"
+                                    alt="Tableau de relevé des mesures WiFi eduroam (AP, Signal Strength, Signal Level, Noise Level, SNR, Channels)"
+                                    class="img-fluid rounded border border-secondary"
+                                >
+                                <small class="d-block text-muted mt-1">
+                                </small>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </article>
+</section>
+</section>
 
     <section id="Programmer" class="mb-5">
-        <h2>Créer des outils et des applications informatiques pour les RT</h2>
-        <p>Vos stages, alternances ou emplois...</p>
+        <section id="rt3-creer-outils" class="mb-5">
+    <h2 class="border-bottom border-secondary pb-2 mb-3">Créer des outils et des applications informatiques pour les R&amp;T</h2>
+
+    <article class="card mb-4" style="border: 2px solid #c084fc; border-radius: 10px; background-color: transparent;">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-dark table-bordered mb-0 align-middle">
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="w-25 text-info">Description de la preuve</th>
+                            <td>
+                                Déplacement, copie, suppression et recherche de fichiers en ligne de commande.
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-info">Difficultés</th>
+                            <td>
+                                Assimilation initiale de la syntaxe des commandes et mémorisation des différentes options, malgré une progression par la pratique.
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-info">Démarche &amp; axes d'amélioration</th>
+                            <td>
+                                Construction logique des enchaînements de commandes, avec pour objectif d'élargir le répertoire de commandes maîtrisées et de fluidifier leur combinaison.
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-info">Visuel de la preuve</th>
+                            <td>
+                                <img
+                                    src="{{ asset('images/linux.png') }}"
+                                    alt="Capture de preuve — Commandes système AC13.01"
+                                    class="img-fluid rounded border border-secondary"
+                                >
+                                <small class="d-block text-muted mt-1">
+                                </small>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </article>
+</section>
     </section>
 {% endblock %}
